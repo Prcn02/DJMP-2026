@@ -1,2 +1,2 @@
-# DJMP-2026
-David, Juliana, Maycon and Pedro
+# ADJMP-2026
+Amanda, David, Juliana, Maycon and Pedro
